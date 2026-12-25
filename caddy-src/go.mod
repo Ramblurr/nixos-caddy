@@ -1,6 +1,6 @@
 module caddy
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/caddy-dns/cloudflare v0.2.4
